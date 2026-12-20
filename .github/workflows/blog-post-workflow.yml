@@ -1,16 +1,19 @@
 name: Latest blog post workflow
 on:
   schedule:
-    # Runs every hour
-    - cron: '0 * * * *'
+    # Once a day at 12:00 UTC (07:00 America/Toronto in winter)
+    - cron: '0 12 * * *'
   workflow_dispatch:
-  
+
+permissions:
+  contents: write
+
 jobs:
   update-readme-with-blog:
     name: Update this repo's README with latest blog posts
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
-      - uses: gautamkrishnar/blog-post-workflow@master
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1.9.8
         with:
-          feed_list: 'https://sameerwasim.github.io/feed.xml'
+          feed_list: 'https://sameerwasim.com/feed.xml'
