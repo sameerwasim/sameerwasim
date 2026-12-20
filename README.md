@@ -49,6 +49,16 @@ SheetJP helps users access Japanese vehicle auction information and reports, mak
 - Built SaaS platforms using Next.js, Supabase, and Flask.
 - Developed MERN applications and React Native apps processing 400+ transactions monthly.
 
+### Latest Blog Posts
+
+<!-- BLOG-POST-LIST:START -->
+- [How to Add Free SSL to Your Website Using Certbot](https://sameerwasim.com/blog/how-to-add-ssl-using-certbot)
+- [The Rise of LLMs and Chatbots - A Developer's Survival Guide](https://sameerwasim.com/blog/the-rise-of-llms-and-chatbots-a-developers-survival-guide)
+- [Integrate a chatbot in your website using OpenAI](https://sameerwasim.com/blog/integrate-a-chatbot-using-openai)
+- [ChatGPT: How It Improved My Skills While Tempting Me to Embrace Laziness as a Developer](https://sameerwasim.com/blog/how-It-improved-my-skills-while-tempting-me-to-embrace-laziness-as-a-developer)
+- [Task scheduling Problems within distributed system](https://sameerwasim.com/blog/task-scheduling-problems-within-distributed-system)
+<!-- BLOG-POST-LIST:END -->
+
 ### Find Me Around the Web
 
 - **Website:** [sameerwasim.com](https://sameerwasim.com)
